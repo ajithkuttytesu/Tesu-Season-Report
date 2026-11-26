@@ -1,0 +1,115 @@
+# Monthly refresh of the ongoing season.
+#
+# Runs src/refresh.py on a GitHub-hosted runner, then either
+#   - mode "pr"      (default): pushes the result to a branch and opens a pull
+#                    request; merging it to main triggers pages.yml and the
+#                    site updates, or
+#   - mode "publish": commits straight to main and starts the Pages deploy.
+# A refresh that prints a WARNING always goes the pull-request route.
+# Start it by hand from the Actions tab ("Run workflow") to pick a mode.
+#
+# Note: the fetch cache (.cache/) is not kept between runs, so every run
+# re-downloads the ongoing season from tournamentsoftware.com (finished
+# seasons are re-rendered from their frozen data without network access).
+name: Monthly results refresh
+
+on:
+  schedule:
+    - cron: "0 4 2 * *"     # 04:00 UTC on the 2nd of every month
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "pr = open a pull request for review, publish = commit to main and deploy"
+        type: choice
+        options: [pr, publish]
+        default: pr
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      MODE: ${{ inputs.mode || 'pr' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run refresh.py
+        working-directory: src
+        run: |
+          set -o pipefail
+          python refresh.py 2>&1 | tee ../refresh.log
+
+      - name: Guard finished seasons
+        # Domain rule: git is authoritative for a final season's data.
+        run: |
+          finals=$(python -c "import json; print(' '.join(s['season'] for s in json.load(open('src/seasons.json', encoding='utf-8')) if s['status']=='final'))")
+          for s in $finals; do
+            if ! git diff --quiet -- "data/$s"; then
+              echo "::error::refresh changed data/$s, which belongs to a final season"
+              git diff --stat -- "data/$s"
+              exit 1
+            fi
+          done
+
+      - name: Commit and publish
+        run: |
+          if [ -z "$(git status --porcelain -- data Output src/seasons.json)" ]; then
+            echo "No changes - nothing to publish."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          today=$(date -u +%Y-%m-%d)
+          season=$(python -c "import json; print(next(s['season'] for s in json.load(open('src/seasons.json', encoding='utf-8')) if s['status']=='ongoing'))")
+          git add -A data Output src/seasons.json
+          git commit -q -m "$season season: refresh $today (automated)"
+
+          warnings=$(grep -c "WARNING" refresh.log || true)
+          if [ "$MODE" = "publish" ] && [ "$warnings" = "0" ]; then
+            git push origin HEAD:main
+            # Pushes made with the workflow token don't trigger other
+            # workflows, so start the Pages deploy explicitly.
+            gh workflow run pages.yml --ref main
+            echo "Published to main and started the Pages deploy."
+          else
+            branch="refresh/$today"
+            git push -f origin HEAD:"$branch"
+            {
+              echo "Automated monthly refresh of the **$season** season ($today)."
+              echo
+              if [ "$warnings" != "0" ]; then
+                echo "> **refresh.py printed warnings - check before merging:**"
+                echo '```'; grep "WARNING" refresh.log; echo '```'
+                echo
+              fi
+              echo "Changed files:"
+              echo '```'; git show --stat --format= HEAD; echo '```'
+              echo
+              echo "Merging this pull request publishes the update to https://tulokset.tervasulka.fi."
+            } > pr-body.md
+            gh pr create --base main --head "$branch" \
+              --title "$season season: refresh $today" --body-file pr-body.md \
+              || echo "A pull request for $branch already exists; branch updated."
+          fi
+
+      - name: Keep the log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-log
+          path: refresh.log
+          retention-days: 90

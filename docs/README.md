@@ -303,6 +303,20 @@ record from `tulokset` to `ajithkuttytesu.github.io` and remove any old
 `A`/`AAAA` record for `tulokset`. (Until 2026 the pages were uploaded by hand
 to a Zoner cPanel webhotel, which has been discontinued.)
 
+**Scheduled refresh on GitHub.** `.github/workflows/refresh.yml` runs
+`refresh.py` on a GitHub runner at 04:00 UTC on the 2nd of every month. By
+default it pushes the result to a `refresh/<date>` branch and opens a pull
+request; merging the pull request deploys the site. A run started by hand
+from the Actions tab can choose mode `publish`, which commits straight to
+`main` and deploys. A refresh that prints a `WARNING` (e.g. a sharp drop in
+player count) always opens a pull request. The run fails without publishing
+if it would change any `final` season's `data/` folder. The fetch cache is
+not kept between runs, so each run downloads the ongoing season again. The
+log is saved as the run's `refresh-log` artifact. One-time setup: in Settings
+→ Actions → General → Workflow permissions, tick *Allow GitHub Actions to
+create and approve pull requests*. Starting a new season (below) stays a
+manual edit of `seasons.json`.
+
 **Add a name alias** (same player appearing under two spellings): add the
 token-key mapping to `NAME_ALIASES` in `src/twlib.py` (and
 `DISPLAY_OVERRIDES` if the preferred display name needs forcing), then re-run
