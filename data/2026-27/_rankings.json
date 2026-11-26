@@ -1,39 +1,8 @@
 {
- "Elias Vuollet": {
-  "member_id": "2648138",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=2648138",
-  "season_points": 3800.0,
-  "tournaments": [
-   {
-    "tournament": "FZ Forza Sulkaset Eliitti 2026",
-    "date": "2026-09-26",
-    "week": "2026-39",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/946c6379-38c3-459e-b8a8-f221dd2a5fd7",
-    "points": 3800.0,
-    "events": [
-     {
-      "event": "MS A",
-      "placing": "2",
-      "points": 1700.0
-     },
-     {
-      "event": "XD A",
-      "placing": "1",
-      "points": 1400.0
-     },
-     {
-      "event": "MD A",
-      "placing": "5/8",
-      "points": 700.0
-     }
-    ]
-   }
-  ]
- },
  "Ilari Leskelä": {
   "member_id": "2377259",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=2377259",
-  "season_points": 2950.0,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2377259",
+  "season_points": 5030.0,
   "tournaments": [
    {
     "tournament": "Ylivieskan kansallinen 2026",
@@ -67,12 +36,62 @@
       "points": 2000.0
      }
     ]
+   },
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 2080.0,
+    "events": [
+     {
+      "event": "MS A",
+      "placing": "5/8",
+      "points": 1120.0
+     },
+     {
+      "event": "MD A",
+      "placing": "5/8",
+      "points": 960.0
+     }
+    ]
+   }
+  ]
+ },
+ "Elias Vuollet": {
+  "member_id": "2648138",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2648138",
+  "season_points": 3800.0,
+  "tournaments": [
+   {
+    "tournament": "FZ Forza Sulkaset Eliitti 2026",
+    "date": "2026-09-26",
+    "week": "2026-39",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/946c6379-38c3-459e-b8a8-f221dd2a5fd7",
+    "points": 3800.0,
+    "events": [
+     {
+      "event": "MS A",
+      "placing": "2",
+      "points": 1700.0
+     },
+     {
+      "event": "XD A",
+      "placing": "1",
+      "points": 1400.0
+     },
+     {
+      "event": "MD A",
+      "placing": "5/8",
+      "points": 700.0
+     }
+    ]
    }
   ]
  },
  "Nelly Määttä": {
   "member_id": "4688983",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=4688983",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=4688983",
   "season_points": 2700.0,
   "tournaments": [
    {
@@ -101,10 +120,117 @@
    }
   ]
  },
+ "Pauli Alapukki": {
+  "member_id": "6336010",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=6336010",
+  "season_points": 2042.5,
+  "tournaments": [
+   {
+    "tournament": "Jyväskylän Elokuun kansalliset",
+    "date": "2026-08-15",
+    "week": "2026-33",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/fbf6d067-0386-4cf7-99f4-0be2d8d3a9f0",
+    "points": 32.5,
+    "events": [
+     {
+      "event": "MD B",
+      "placing": "5/8",
+      "points": 20.0
+     },
+     {
+      "event": "MS A",
+      "placing": "5/8",
+      "points": 12.5
+     }
+    ]
+   },
+   {
+    "tournament": "Ylivieskan kansallinen 2026",
+    "date": "2026-08-22",
+    "week": "2026-34",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
+    "points": 540.0,
+    "events": [
+     {
+      "event": "MS A",
+      "placing": "3/4",
+      "points": 300.0
+     },
+     {
+      "event": "MD B",
+      "placing": "1",
+      "points": 240.0
+     }
+    ]
+   },
+   {
+    "tournament": "FZ Forza Sulkaset Eliitti 2026",
+    "date": "2026-09-26",
+    "week": "2026-39",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/946c6379-38c3-459e-b8a8-f221dd2a5fd7",
+    "points": 310.0,
+    "events": [
+     {
+      "event": "MS A",
+      "placing": "17/32",
+      "points": 300.0
+     },
+     {
+      "event": "MD B",
+      "placing": "17/32",
+      "points": 10.0
+     }
+    ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 730.0,
+    "events": [
+     {
+      "event": "MS A",
+      "placing": "3/4",
+      "points": 300.0
+     },
+     {
+      "event": "MD A",
+      "placing": "2",
+      "points": 250.0
+     },
+     {
+      "event": "MD B",
+      "placing": "2",
+      "points": 180.0
+     }
+    ]
+   },
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 430.0,
+    "events": [
+     {
+      "event": "MD B",
+      "placing": "5/8",
+      "points": 390.0
+     },
+     {
+      "event": "MS A",
+      "placing": "17/32",
+      "points": 40.0
+     }
+    ]
+   }
+  ]
+ },
  "Jonathan Jinu John": {
   "member_id": "6409529",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=6409529",
-  "season_points": 1197.5,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=6409529",
+  "season_points": 1767.5,
   "tournaments": [
    {
     "tournament": "Jyväskylän Elokuun kansalliset",
@@ -210,49 +336,191 @@
       "points": 150.0
      }
     ]
-   }
-  ]
- },
- "Pauli Alapukki": {
-  "member_id": "6336010",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=6336010",
-  "season_points": 882.5,
-  "tournaments": [
+   },
    {
-    "tournament": "Jyväskylän Elokuun kansalliset",
-    "date": "2026-08-15",
-    "week": "2026-33",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/fbf6d067-0386-4cf7-99f4-0be2d8d3a9f0",
-    "points": 32.5,
+    "tournament": "BadU Juniorieliitti 2026",
+    "date": "2026-11-07",
+    "week": "2026-45",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/1aae5ce5-8f59-4409-b96d-a51e3651f5b6",
+    "points": 425.0,
     "events": [
      {
-      "event": "MD B",
+      "event": "BS U15",
       "placing": "5/8",
-      "points": 20.0
+      "points": 275.0
      },
      {
-      "event": "MS A",
-      "placing": "5/8",
-      "points": 12.5
+      "event": "BD U15",
+      "placing": "3/4",
+      "points": 150.0
      }
     ]
    },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 145.0,
+    "events": [
+     {
+      "event": "MS C",
+      "placing": "1",
+      "points": 140.0
+     },
+     {
+      "event": "MS B",
+      "placing": "9/16",
+      "points": 2.5
+     },
+     {
+      "event": "MD C",
+      "placing": "17/32",
+      "points": 2.5
+     }
+    ]
+   }
+  ]
+ },
+ "Aki-Petteri Pokka": {
+  "member_id": "2648137",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2648137",
+  "season_points": 1100.0,
+  "tournaments": [
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 1100.0,
+    "events": [
+     {
+      "event": "MS B",
+      "placing": "3/4",
+      "points": 780.0
+     },
+     {
+      "event": "MD A",
+      "placing": "9/16",
+      "points": 320.0
+     }
+    ]
+   }
+  ]
+ },
+ "Iiro Romppainen": {
+  "member_id": "2377347",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2377347",
+  "season_points": 1085.0,
+  "tournaments": [
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 1085.0,
+    "events": [
+     {
+      "event": "XD A",
+      "placing": "3/4",
+      "points": 960.0
+     },
+     {
+      "event": "MD V",
+      "placing": "5/8",
+      "points": 125.0
+     }
+    ]
+   }
+  ]
+ },
+ "Marko Koivusaari": {
+  "member_id": "2377280",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2377280",
+  "season_points": 865.0,
+  "tournaments": [
+   {
+    "tournament": "Helsinki Open Eliitti 2026",
+    "date": "2026-10-30",
+    "week": "2026-44",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/4bd6578f-c127-4b85-b197-c52f77ef324c",
+    "points": 225.0,
+    "events": [
+     {
+      "event": "MD A",
+      "placing": "9/16",
+      "points": 200.0
+     },
+     {
+      "event": "MS A",
+      "placing": "33/64",
+      "points": 25.0
+     }
+    ]
+   },
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 640.0,
+    "events": [
+     {
+      "event": "MS A",
+      "placing": "9/16",
+      "points": 320.0
+     },
+     {
+      "event": "MD A",
+      "placing": "9/16",
+      "points": 320.0
+     }
+    ]
+   }
+  ]
+ },
+ "Hoang Nguyen": {
+  "member_id": "5254338",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=5254338",
+  "season_points": 710.0,
+  "tournaments": [
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 710.0,
+    "events": [
+     {
+      "event": "XD B",
+      "placing": "3/4",
+      "points": 390.0
+     },
+     {
+      "event": "MD A",
+      "placing": "9/16",
+      "points": 320.0
+     }
+    ]
+   }
+  ]
+ },
+ "Nuwan Withanage": {
+  "member_id": "9363921",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9363921",
+  "season_points": 657.5,
+  "tournaments": [
    {
     "tournament": "Ylivieskan kansallinen 2026",
     "date": "2026-08-22",
     "week": "2026-34",
     "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 540.0,
+    "points": 60.0,
     "events": [
      {
-      "event": "MS A",
-      "placing": "3/4",
-      "points": 300.0
-     },
-     {
       "event": "MD B",
-      "placing": "1",
-      "points": 240.0
+      "placing": "5/8",
+      "points": 60.0
      }
     ]
    },
@@ -261,17 +529,106 @@
     "date": "2026-09-26",
     "week": "2026-39",
     "url": "https://badmintonfinland.tournamentsoftware.com/tournament/946c6379-38c3-459e-b8a8-f221dd2a5fd7",
-    "points": 310.0,
+    "points": 25.0,
     "events": [
      {
       "event": "MS A",
-      "placing": "17/32",
-      "points": 300.0
-     },
+      "placing": "33/64",
+      "points": 25.0
+     }
+    ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 252.5,
+    "events": [
      {
       "event": "MD B",
-      "placing": "17/32",
-      "points": 10.0
+      "placing": "1",
+      "points": 240.0
+     },
+     {
+      "event": "MS A",
+      "placing": "9/16",
+      "points": 12.5
+     }
+    ]
+   },
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 320.0,
+    "events": [
+     {
+      "event": "MS A",
+      "placing": "9/16",
+      "points": 320.0
+     }
+    ]
+   }
+  ]
+ },
+ "Jenni Lahti": {
+  "member_id": "2698049",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2698049",
+  "season_points": 625.0,
+  "tournaments": [
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 625.0,
+    "events": [
+     {
+      "event": "XD V",
+      "placing": "9/16",
+      "points": 375.0
+     },
+     {
+      "event": "WD V",
+      "placing": "9/16",
+      "points": 250.0
+     }
+    ]
+   }
+  ]
+ },
+ "Parisa Rezaeei": {
+  "member_id": "8297046",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=8297046",
+  "season_points": 490.0,
+  "tournaments": [
+   {
+    "tournament": "Ylivieskan kansallinen 2026",
+    "date": "2026-08-22",
+    "week": "2026-34",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
+    "points": 100.0,
+    "events": [
+     {
+      "event": "XD B",
+      "placing": "2",
+      "points": 100.0
+     }
+    ]
+   },
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 390.0,
+    "events": [
+     {
+      "event": "XD B",
+      "placing": "3/4",
+      "points": 390.0
      }
     ]
    }
@@ -279,7 +636,7 @@
  },
  "Markus Heikkinen": {
   "member_id": "2377313",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=2377313",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2377313",
   "season_points": 440.0,
   "tournaments": [
    {
@@ -298,10 +655,79 @@
    }
   ]
  },
+ "Nipun Waas": {
+  "member_id": "9318269",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9318269",
+  "season_points": 425.0,
+  "tournaments": [
+   {
+    "tournament": "Ylivieskan kansallinen 2026",
+    "date": "2026-08-22",
+    "week": "2026-34",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
+    "points": 100.0,
+    "events": [
+     {
+      "event": "MD B",
+      "placing": "5/8",
+      "points": 60.0
+     },
+     {
+      "event": "XD C",
+      "placing": "3/4",
+      "points": 40.0
+     }
+    ]
+   },
+   {
+    "tournament": "Kuopion kansalliset 2026, SaSu 50v. juhlakilpailu",
+    "date": "2026-10-03",
+    "week": "2026-40",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/df433be5-8d5d-44b9-81f3-b9c74448ea45",
+    "points": 5.0,
+    "events": [
+     {
+      "event": "MS C",
+      "placing": "9/16",
+      "points": 2.5
+     },
+     {
+      "event": "XD C",
+      "placing": "5/8",
+      "points": 2.5
+     }
+    ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 320.0,
+    "events": [
+     {
+      "event": "MD B",
+      "placing": "1",
+      "points": 240.0
+     },
+     {
+      "event": "XD C",
+      "placing": "3/4",
+      "points": 60.0
+     },
+     {
+      "event": "MD C",
+      "placing": "9/16",
+      "points": 20.0
+     }
+    ]
+   }
+  ]
+ },
  "Jinu John": {
   "member_id": "6887913",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=6887913",
-  "season_points": 227.5,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=6887913",
+  "season_points": 320.0,
   "tournaments": [
    {
     "tournament": "Jyväskylän Elokuun kansalliset",
@@ -359,54 +785,73 @@
       "points": 2.5
      }
     ]
-   }
-  ]
- },
- "Marko Koivusaari": {
-  "member_id": "2377280",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=2377280",
-  "season_points": 225.0,
-  "tournaments": [
+   },
    {
-    "tournament": "Helsinki Open Eliitti 2026",
-    "date": "2026-10-30",
-    "week": "2026-44",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/4bd6578f-c127-4b85-b197-c52f77ef324c",
-    "points": 225.0,
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 92.5,
     "events": [
      {
-      "event": "MD A",
-      "placing": "9/16",
-      "points": 200.0
+      "event": "MD C",
+      "placing": "3/4",
+      "points": 90.0
      },
      {
-      "event": "MS A",
-      "placing": "33/64",
-      "points": 25.0
+      "event": "MD B",
+      "placing": "9/16",
+      "points": 2.5
      }
     ]
    }
   ]
  },
- "Sanath K S": {
-  "member_id": "8337049",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=8337049",
-  "season_points": 195.0,
+ "Abin Babu": {
+  "member_id": "8324084",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=8324084",
+  "season_points": 252.5,
   "tournaments": [
    {
-    "tournament": "Jyväskylän Elokuun kansalliset",
-    "date": "2026-08-15",
-    "week": "2026-33",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/fbf6d067-0386-4cf7-99f4-0be2d8d3a9f0",
-    "points": 102.5,
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 252.5,
     "events": [
      {
-      "event": "MD C",
-      "placing": "1",
-      "points": 100.0
+      "event": "MS 35",
+      "placing": "2",
+      "points": 250.0
      },
      {
+      "event": "MS C",
+      "placing": "17/32",
+      "points": 2.5
+     }
+    ]
+   }
+  ]
+ },
+ "Ajith Kutty": {
+  "member_id": "2698034",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2698034",
+  "season_points": 247.5,
+  "tournaments": [
+   {
+    "tournament": "Ylivieskan kansallinen 2026",
+    "date": "2026-08-22",
+    "week": "2026-34",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
+    "points": 62.5,
+    "events": [
+     {
       "event": "MD B",
+      "placing": "5/8",
+      "points": 60.0
+     },
+     {
+      "event": "MD C",
       "placing": "9/16",
       "points": 2.5
      }
@@ -430,13 +875,32 @@
       "points": 2.5
      }
     ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 92.5,
+    "events": [
+     {
+      "event": "MD C",
+      "placing": "3/4",
+      "points": 90.0
+     },
+     {
+      "event": "MD B",
+      "placing": "9/16",
+      "points": 2.5
+     }
+    ]
    }
   ]
  },
  "Ashlyn Jinu": {
   "member_id": "7142812",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=7142812",
-  "season_points": 156.0,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=7142812",
+  "season_points": 246.0,
   "tournaments": [
    {
     "tournament": "Puistolan juniorikansallinen + BC - 2026",
@@ -489,28 +953,47 @@
       "points": 30.0
      }
     ]
+   },
+   {
+    "tournament": "BadU Juniorieliitti 2026",
+    "date": "2026-11-07",
+    "week": "2026-45",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/1aae5ce5-8f59-4409-b96d-a51e3651f5b6",
+    "points": 90.0,
+    "events": [
+     {
+      "event": "GD U11",
+      "placing": "1",
+      "points": 48.0
+     },
+     {
+      "event": "GS U11",
+      "placing": "2",
+      "points": 42.0
+     }
+    ]
    }
   ]
  },
- "Ajith Kutty": {
-  "member_id": "2698034",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=2698034",
-  "season_points": 155.0,
+ "Sanath K S": {
+  "member_id": "8337049",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=8337049",
+  "season_points": 245.0,
   "tournaments": [
    {
-    "tournament": "Ylivieskan kansallinen 2026",
-    "date": "2026-08-22",
-    "week": "2026-34",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 62.5,
+    "tournament": "Jyväskylän Elokuun kansalliset",
+    "date": "2026-08-15",
+    "week": "2026-33",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/fbf6d067-0386-4cf7-99f4-0be2d8d3a9f0",
+    "points": 102.5,
     "events": [
      {
-      "event": "MD B",
-      "placing": "5/8",
-      "points": 60.0
+      "event": "MD C",
+      "placing": "1",
+      "points": 100.0
      },
      {
-      "event": "MD C",
+      "event": "MD B",
       "placing": "9/16",
       "points": 2.5
      }
@@ -534,13 +1017,58 @@
       "points": 2.5
      }
     ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 50.0,
+    "events": [
+     {
+      "event": "XD C",
+      "placing": "5/8",
+      "points": 30.0
+     },
+     {
+      "event": "MD C",
+      "placing": "9/16",
+      "points": 20.0
+     }
+    ]
+   }
+  ]
+ },
+ "Aaro Romppainen": {
+  "member_id": "2377427",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2377427",
+  "season_points": 235.0,
+  "tournaments": [
+   {
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 235.0,
+    "events": [
+     {
+      "event": "MS B",
+      "placing": "17/32",
+      "points": 195.0
+     },
+     {
+      "event": "MD A",
+      "placing": "17/32",
+      "points": 40.0
+     }
+    ]
    }
   ]
  },
  "Ashwath Kutty": {
   "member_id": "8322098",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=8322098",
-  "season_points": 152.5,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=8322098",
+  "season_points": 222.5,
   "tournaments": [
    {
     "tournament": "Ylivieskan kansallinen 2026",
@@ -574,13 +1102,27 @@
       "points": 50.0
      }
     ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 70.0,
+    "events": [
+     {
+      "event": "BS U15",
+      "placing": "2",
+      "points": 70.0
+     }
+    ]
    }
   ]
  },
  "Juhana Paaso": {
   "member_id": "7143531",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=7143531",
-  "season_points": 142.5,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=7143531",
+  "season_points": 180.1,
   "tournaments": [
    {
     "tournament": "Ylivieskan kansallinen 2026",
@@ -605,12 +1147,149 @@
       "points": 2.5
      }
     ]
+   },
+   {
+    "tournament": "BadU Juniorieliitti 2026",
+    "date": "2026-11-07",
+    "week": "2026-45",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/1aae5ce5-8f59-4409-b96d-a51e3651f5b6",
+    "points": 32.6,
+    "events": [
+     {
+      "event": "BS U17",
+      "placing": "33/64",
+      "points": 16.3
+     },
+     {
+      "event": "BD U17",
+      "placing": "9/16",
+      "points": 16.3
+     }
+    ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 5.0,
+    "events": [
+     {
+      "event": "MS B",
+      "placing": "9/16",
+      "points": 2.5
+     },
+     {
+      "event": "MS C",
+      "placing": "17/32",
+      "points": 2.5
+     }
+    ]
+   }
+  ]
+ },
+ "Eemil Manninen": {
+  "member_id": "9342414",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9342414",
+  "season_points": 117.5,
+  "tournaments": [
+   {
+    "tournament": "Mansen Sulan Ylöjärven kansalliset 2026",
+    "date": "2026-09-19",
+    "week": "2026-38",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/f8a75e27-7165-421f-8a14-5557c9fdb16d",
+    "points": 12.5,
+    "events": [
+     {
+      "event": "BS U15",
+      "placing": "5/8",
+      "points": 10.0
+     },
+     {
+      "event": "MS C",
+      "placing": "17/32",
+      "points": 2.5
+     }
+    ]
+   },
+   {
+    "tournament": "FZ Forza Sulkaset Eliitti 2026",
+    "date": "2026-09-26",
+    "week": "2026-39",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/946c6379-38c3-459e-b8a8-f221dd2a5fd7",
+    "points": 2.5,
+    "events": [
+     {
+      "event": "BS U15",
+      "placing": "9/16",
+      "points": 2.5
+     }
+    ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 102.5,
+    "events": [
+     {
+      "event": "BS U15",
+      "placing": "1",
+      "points": 100.0
+     },
+     {
+      "event": "MS C",
+      "placing": "17/32",
+      "points": 2.5
+     }
+    ]
+   }
+  ]
+ },
+ "Yini Wang": {
+  "member_id": "9764412",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9764412",
+  "season_points": 110.0,
+  "tournaments": [
+   {
+    "tournament": "Ylivieskan kansallinen 2026",
+    "date": "2026-08-22",
+    "week": "2026-34",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
+    "points": 40.0,
+    "events": [
+     {
+      "event": "XD C",
+      "placing": "3/4",
+      "points": 40.0
+     }
+    ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 70.0,
+    "events": [
+     {
+      "event": "XD C",
+      "placing": "3/4",
+      "points": 60.0
+     },
+     {
+      "event": "WD C",
+      "placing": "3/4",
+      "points": 10.0
+     }
+    ]
    }
   ]
  },
  "Narasimhulu Thoti": {
   "member_id": "7904569",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=7904569",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=7904569",
   "season_points": 107.5,
   "tournaments": [
    {
@@ -648,123 +1327,51 @@
    }
   ]
  },
- "Nipun Waas": {
-  "member_id": "9318269",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9318269",
-  "season_points": 105.0,
+ "Paavo Ihme": {
+  "member_id": "9740052",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9740052",
+  "season_points": 67.5,
   "tournaments": [
    {
     "tournament": "Ylivieskan kansallinen 2026",
     "date": "2026-08-22",
     "week": "2026-34",
     "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 100.0,
-    "events": [
-     {
-      "event": "MD B",
-      "placing": "5/8",
-      "points": 60.0
-     },
-     {
-      "event": "XD C",
-      "placing": "3/4",
-      "points": 40.0
-     }
-    ]
-   },
-   {
-    "tournament": "Kuopion kansalliset 2026, SaSu 50v. juhlakilpailu",
-    "date": "2026-10-03",
-    "week": "2026-40",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/df433be5-8d5d-44b9-81f3-b9c74448ea45",
-    "points": 5.0,
+    "points": 32.5,
     "events": [
      {
       "event": "MS C",
       "placing": "9/16",
-      "points": 2.5
+      "points": 20.0
      },
      {
-      "event": "XD C",
-      "placing": "5/8",
-      "points": 2.5
-     }
-    ]
-   }
-  ]
- },
- "Parisa Rezaeei": {
-  "member_id": "8297046",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=8297046",
-  "season_points": 100.0,
-  "tournaments": [
-   {
-    "tournament": "Ylivieskan kansallinen 2026",
-    "date": "2026-08-22",
-    "week": "2026-34",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 100.0,
-    "events": [
-     {
-      "event": "XD B",
-      "placing": "2",
-      "points": 100.0
-     }
-    ]
-   }
-  ]
- },
- "Nuwan Withanage": {
-  "member_id": "9363921",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9363921",
-  "season_points": 85.0,
-  "tournaments": [
-   {
-    "tournament": "Ylivieskan kansallinen 2026",
-    "date": "2026-08-22",
-    "week": "2026-34",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 60.0,
-    "events": [
-     {
-      "event": "MD B",
-      "placing": "5/8",
-      "points": 60.0
+      "event": "MS 35",
+      "placing": "3/4",
+      "points": 12.5
      }
     ]
    },
    {
-    "tournament": "FZ Forza Sulkaset Eliitti 2026",
-    "date": "2026-09-26",
-    "week": "2026-39",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/946c6379-38c3-459e-b8a8-f221dd2a5fd7",
-    "points": 25.0,
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 35.0,
     "events": [
      {
-      "event": "MS A",
-      "placing": "33/64",
-      "points": 25.0
-     }
-    ]
-   }
-  ]
- },
- "Yini Wang": {
-  "member_id": "9764412",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9764412",
-  "season_points": 40.0,
-  "tournaments": [
-   {
-    "tournament": "Ylivieskan kansallinen 2026",
-    "date": "2026-08-22",
-    "week": "2026-34",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 40.0,
-    "events": [
+      "event": "MS C",
+      "placing": "9/16",
+      "points": 20.0
+     },
      {
-      "event": "XD C",
+      "event": "MS 35",
       "placing": "3/4",
-      "points": 40.0
+      "points": 12.5
+     },
+     {
+      "event": "MD C",
+      "placing": "17/32",
+      "points": 2.5
      }
     ]
    }
@@ -772,8 +1379,8 @@
  },
  "Tapani Kilpi": {
   "member_id": "2377305",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=2377305",
-  "season_points": 35.1,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=2377305",
+  "season_points": 56.4,
   "tournaments": [
    {
     "tournament": "Sulkakauppa ESB Premier Elite 2026",
@@ -821,70 +1428,32 @@
       "points": 3.8
      }
     ]
-   }
-  ]
- },
- "Paavo Ihme": {
-  "member_id": "9740052",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9740052",
-  "season_points": 32.5,
-  "tournaments": [
+   },
    {
-    "tournament": "Ylivieskan kansallinen 2026",
-    "date": "2026-08-22",
-    "week": "2026-34",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 32.5,
+    "tournament": "Osukon Syyskisat 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/548a22c8-b26a-4687-8ded-4635184674f4",
+    "points": 5.0,
     "events": [
      {
-      "event": "MS C",
-      "placing": "9/16",
-      "points": 20.0
-     },
-     {
-      "event": "MS 35",
-      "placing": "3/4",
-      "points": 12.5
-     }
-    ]
-   }
-  ]
- },
- "Eemil Manninen": {
-  "member_id": "9342414",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9342414",
-  "season_points": 15.0,
-  "tournaments": [
-   {
-    "tournament": "Mansen Sulan Ylöjärven kansalliset 2026",
-    "date": "2026-09-19",
-    "week": "2026-38",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/f8a75e27-7165-421f-8a14-5557c9fdb16d",
-    "points": 12.5,
-    "events": [
-     {
-      "event": "BS U15",
-      "placing": "5/8",
-      "points": 10.0
-     },
-     {
-      "event": "MS C",
+      "event": "MS B",
       "placing": "17/32",
-      "points": 2.5
+      "points": 5.0
      }
     ]
    },
    {
-    "tournament": "FZ Forza Sulkaset Eliitti 2026",
-    "date": "2026-09-26",
-    "week": "2026-39",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/946c6379-38c3-459e-b8a8-f221dd2a5fd7",
-    "points": 2.5,
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "date": "2026-11-21",
+    "week": "2026-47",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "points": 16.3,
     "events": [
      {
-      "event": "BS U15",
-      "placing": "9/16",
-      "points": 2.5
+      "event": "MS B",
+      "placing": "33/64",
+      "points": 16.3
      }
     ]
    }
@@ -892,8 +1461,8 @@
  },
  "Anniina Saarela": {
   "member_id": "9278908",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9278908",
-  "season_points": 10.0,
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9278908",
+  "season_points": 50.0,
   "tournaments": [
    {
     "tournament": "Ylivieskan kansallinen 2026",
@@ -932,12 +1501,76 @@
       "points": 2.5
      }
     ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 40.0,
+    "events": [
+     {
+      "event": "XD C",
+      "placing": "5/8",
+      "points": 30.0
+     },
+     {
+      "event": "WD C",
+      "placing": "3/4",
+      "points": 10.0
+     }
+    ]
+   }
+  ]
+ },
+ "Sreenadh T S": {
+  "member_id": "9742117",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9742117",
+  "season_points": 27.5,
+  "tournaments": [
+   {
+    "tournament": "Ylivieskan kansallinen 2026",
+    "date": "2026-08-22",
+    "week": "2026-34",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
+    "points": 5.0,
+    "events": [
+     {
+      "event": "MS C",
+      "placing": "17/32",
+      "points": 2.5
+     },
+     {
+      "event": "MD C",
+      "placing": "9/16",
+      "points": 2.5
+     }
+    ]
+   },
+   {
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 22.5,
+    "events": [
+     {
+      "event": "MS C",
+      "placing": "9/16",
+      "points": 20.0
+     },
+     {
+      "event": "MD C",
+      "placing": "17/32",
+      "points": 2.5
+     }
+    ]
    }
   ]
  },
  "Senuka Weeraddana": {
   "member_id": "8311835",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=8311835",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=8311835",
   "season_points": 10.0,
   "tournaments": [
    {
@@ -958,7 +1591,7 @@
  },
  "Zhuo Su": {
   "member_id": "9252747",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9252747",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=9252747",
   "season_points": 5.0,
   "tournaments": [
    {
@@ -982,26 +1615,21 @@
    }
   ]
  },
- "Sreenadh T S": {
-  "member_id": "9742117",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=9742117",
-  "season_points": 5.0,
+ "Sathvik Sanath": {
+  "member_id": "8322101",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=8322101",
+  "season_points": 2.5,
   "tournaments": [
    {
-    "tournament": "Ylivieskan kansallinen 2026",
-    "date": "2026-08-22",
-    "week": "2026-34",
-    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/591cb343-1f37-4258-8883-baef154d4181",
-    "points": 5.0,
+    "tournament": "Toholammin kansalliset 2026",
+    "date": "2026-11-14",
+    "week": "2026-46",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "points": 2.5,
     "events": [
      {
-      "event": "MS C",
-      "placing": "17/32",
-      "points": 2.5
-     },
-     {
-      "event": "MD C",
-      "placing": "9/16",
+      "event": "BS U15",
+      "placing": "5/8",
       "points": 2.5
      }
     ]
@@ -1010,7 +1638,7 @@
  },
  "Somnas Dasanayake": {
   "member_id": "8322103",
-  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54586&player=8322103",
+  "url": "https://badmintonfinland.tournamentsoftware.com/ranking/player.aspx?id=54891&player=8322103",
   "season_points": 2.5,
   "tournaments": [
    {

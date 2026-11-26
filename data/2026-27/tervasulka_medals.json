@@ -480,5 +480,281 @@
         "confidence": "confirmed"
       }
     ]
+  },
+  {
+    "date": "2026-11-07",
+    "tournament": "BadU Juniorieliitti 2026",
+    "location": "Badminton United | Vantaa",
+    "tournament_id": "1AAE5CE5-8F59-4409-B96D-A51E3651F5B6",
+    "url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=1aae5ce5-8f59-4409-b96d-a51e3651f5b6",
+    "medals": [
+      {
+        "event": "GS U11",
+        "division": "Junior",
+        "place": "2",
+        "medal": "Silver",
+        "tervasulka_players": [
+          "Ashlyn Jinu"
+        ],
+        "all_players_in_entry": [
+          "Ashlyn Jinu"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "BD U15",
+        "division": "Junior",
+        "place": "3/4",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Jonathan Jinu John"
+        ],
+        "all_players_in_entry": [
+          "Jonathan Jinu John",
+          "Linus Luoma-Aho"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "GD U11",
+        "division": "Junior",
+        "place": "1",
+        "medal": "Gold",
+        "tervasulka_players": [
+          "Ashlyn Jinu"
+        ],
+        "all_players_in_entry": [
+          "Ashlyn Jinu",
+          "Aaradhya Jessica Sowpati"
+        ],
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "tournament": "Toholammin kansalliset 2026",
+    "location": "Toholammin Urheilijat | Toholampi",
+    "tournament_id": "9D6C8929-5761-49BD-99BA-71AC174A59D4",
+    "url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "medals": [
+      {
+        "event": "MS A",
+        "division": "A",
+        "place": "3",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Pauli Alapukki"
+        ],
+        "all_players_in_entry": [
+          "Pauli Alapukki"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "MS C",
+        "division": "C",
+        "place": "1",
+        "medal": "Gold",
+        "tervasulka_players": [
+          "Jonathan Jinu John"
+        ],
+        "all_players_in_entry": [
+          "Jonathan Jinu John"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "MS 35",
+        "division": "Senior",
+        "place": "2",
+        "medal": "Silver",
+        "tervasulka_players": [
+          "Abin Babu"
+        ],
+        "all_players_in_entry": [
+          "Abin Babu"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "MS 35",
+        "division": "Senior",
+        "place": "3",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Paavo Ihme"
+        ],
+        "all_players_in_entry": [
+          "Paavo Ihme"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "BS U15",
+        "division": "Junior",
+        "place": "1",
+        "medal": "Gold",
+        "tervasulka_players": [
+          "Eemil Manninen"
+        ],
+        "all_players_in_entry": [
+          "Eemil Manninen"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "BS U15",
+        "division": "Junior",
+        "place": "2",
+        "medal": "Silver",
+        "tervasulka_players": [
+          "Ashwath Kutty"
+        ],
+        "all_players_in_entry": [
+          "Ashwath Kutty"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "MD A",
+        "division": "A",
+        "place": "2",
+        "medal": "Silver",
+        "tervasulka_players": [
+          "Pauli Alapukki"
+        ],
+        "all_players_in_entry": [
+          "Pauli Alapukki",
+          "Henri Kangas"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "MD B",
+        "division": "B",
+        "place": "1",
+        "medal": "Gold",
+        "tervasulka_players": [
+          "Nipun Waas",
+          "Nuwan Withanage"
+        ],
+        "all_players_in_entry": [
+          "Nipun Waas",
+          "Nuwan Withanage"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "MD B",
+        "division": "B",
+        "place": "2",
+        "medal": "Silver",
+        "tervasulka_players": [
+          "Pauli Alapukki"
+        ],
+        "all_players_in_entry": [
+          "Pauli Alapukki",
+          "Mika Pasanen"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "MD C",
+        "division": "C",
+        "place": "3/4",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Jinu John",
+          "Ajith Kutty"
+        ],
+        "all_players_in_entry": [
+          "Jinu John",
+          "Ajith Kutty"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "WD C",
+        "division": "C",
+        "place": "3",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Anniina Saarela",
+          "Yini Wang"
+        ],
+        "all_players_in_entry": [
+          "Anniina Saarela",
+          "Yini Wang"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "XD C",
+        "division": "C",
+        "place": "3/4",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Nipun Waas",
+          "Yini Wang"
+        ],
+        "all_players_in_entry": [
+          "Nipun Waas",
+          "Yini Wang"
+        ],
+        "confidence": "confirmed"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "tournament": "Jyväskylä Premier Elite 2026",
+    "location": "Jyväskylän Sulkapalloseura | Jyväskylä",
+    "tournament_id": "8725AD8A-8C87-455B-AF45-F01BA076216A",
+    "url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=8725ad8a-8c87-455b-af45-f01ba076216a",
+    "medals": [
+      {
+        "event": "MS B",
+        "division": "B",
+        "place": "3/4",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Aki-Petteri Pokka"
+        ],
+        "all_players_in_entry": [
+          "Aki-Petteri Pokka"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "XD A",
+        "division": "A",
+        "place": "3/4",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Iiro Romppainen"
+        ],
+        "all_players_in_entry": [
+          "Iiro Romppainen",
+          "Nelly Määttä"
+        ],
+        "confidence": "confirmed"
+      },
+      {
+        "event": "XD B",
+        "division": "B",
+        "place": "3/4",
+        "medal": "Bronze",
+        "tervasulka_players": [
+          "Hoang Nguyen",
+          "Parisa Rezaeei"
+        ],
+        "all_players_in_entry": [
+          "Hoang Nguyen",
+          "Parisa Rezaeei"
+        ],
+        "confidence": "confirmed"
+      }
+    ]
   }
 ]

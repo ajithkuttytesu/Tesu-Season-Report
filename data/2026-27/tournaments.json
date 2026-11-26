@@ -251,5 +251,106 @@
     ],
     "tervasulka_medals": 0,
     "has_published_results": true
+  },
+  {
+    "date": "2026-11-07",
+    "name": "BadU Juniorieliitti 2026",
+    "location": "Badminton United | Vantaa",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/1aae5ce5-8f59-4409-b96d-a51e3651f5b6",
+    "winners_url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=1aae5ce5-8f59-4409-b96d-a51e3651f5b6",
+    "tournament_id": "1AAE5CE5-8F59-4409-B96D-A51E3651F5B6",
+    "entry_list_shows": "club",
+    "players": 179,
+    "tervasulka_entrants": [
+      "Jinu John, Jonathan",
+      "Jinu, Ashlyn",
+      "Paaso, Juhana"
+    ],
+    "tervasulka_medals": 3,
+    "has_published_results": true
+  },
+  {
+    "date": "2026-11-14",
+    "name": "Osukon Syyskisat 2026",
+    "location": "Otaniemen Sulkapallokerho | Espoo",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/548a22c8-b26a-4687-8ded-4635184674f4",
+    "winners_url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=548a22c8-b26a-4687-8ded-4635184674f4",
+    "tournament_id": "548A22C8-B26A-4687-8DED-4635184674F4",
+    "entry_list_shows": "club",
+    "players": 296,
+    "tervasulka_entrants": [
+      "Kilpi, Tapani"
+    ],
+    "tervasulka_medals": 0,
+    "has_published_results": true
+  },
+  {
+    "date": "2026-11-14",
+    "name": "Toholammin kansalliset 2026",
+    "location": "Toholammin Urheilijat | Toholampi",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "winners_url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=9d6c8929-5761-49bd-99ba-71ac174a59d4",
+    "tournament_id": "9D6C8929-5761-49BD-99BA-71AC174A59D4",
+    "entry_list_shows": "club",
+    "players": 85,
+    "tervasulka_entrants": [
+      "Alapukki, Pauli",
+      "Babu, Abin",
+      "Ihme, Paavo",
+      "Jinu John, Jonathan",
+      "John, Jinu",
+      "K S, Sanath",
+      "Kutty, Ajith",
+      "Kutty, Ashwath",
+      "Manninen, Eemil",
+      "Paaso, Juhana",
+      "Saarela, Anniina",
+      "Sanath, Sathvik",
+      "T S, Sreenadh",
+      "Waas, Nipun",
+      "Wang, Yini",
+      "Withanage, Nuwan"
+    ],
+    "tervasulka_medals": 12,
+    "has_published_results": true
+  },
+  {
+    "date": "2026-11-21",
+    "name": "Halikon Sulkiksen syyskisat 2026",
+    "location": "Halikon Sulkis | Salo",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/2fcbe71b-de8a-4864-8f8d-cc47177b1f6f",
+    "winners_url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=2fcbe71b-de8a-4864-8f8d-cc47177b1f6f",
+    "tournament_id": "2FCBE71B-DE8A-4864-8F8D-CC47177B1F6F",
+    "entry_list_shows": "club",
+    "players": 100,
+    "tervasulka_entrants": [],
+    "tervasulka_medals": 0,
+    "has_published_results": true
+  },
+  {
+    "date": "2026-11-21",
+    "name": "Jyväskylä Premier Elite 2026",
+    "location": "Jyväskylän Sulkapalloseura | Jyväskylä",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/8725ad8a-8c87-455b-af45-f01ba076216a",
+    "winners_url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=8725ad8a-8c87-455b-af45-f01ba076216a",
+    "tournament_id": "8725AD8A-8C87-455B-AF45-F01BA076216A",
+    "entry_list_shows": "club",
+    "players": 279,
+    "tervasulka_entrants": [
+      "Alapukki, Pauli",
+      "Kilpi, Tapani",
+      "Koivusaari, Marko",
+      "Lahti, Jenni",
+      "Leskelä, Ilari",
+      "Nguyen, Hoang",
+      "Pokka, Aki-Petteri",
+      "Rezaeei, Parisa",
+      "Romppainen, Aaro",
+      "Romppainen, Iiro",
+      "Vuollet, Elias",
+      "Withanage, Nuwan"
+    ],
+    "tervasulka_medals": 3,
+    "has_published_results": true
   }
 ]
