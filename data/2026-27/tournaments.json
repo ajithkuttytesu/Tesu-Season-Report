@@ -352,5 +352,18 @@
     ],
     "tervasulka_medals": 3,
     "has_published_results": true
+  },
+  {
+    "date": "2026-11-28",
+    "name": "RaSu kansalliset + ikäluokat syksy 2026",
+    "location": "Raision Sulkapalloilijat | Turku",
+    "url": "https://badmintonfinland.tournamentsoftware.com/tournament/7692974e-d146-4325-9f56-fd9536216532",
+    "winners_url": "https://badmintonfinland.tournamentsoftware.com/sport/winners.aspx?id=7692974e-d146-4325-9f56-fd9536216532",
+    "tournament_id": "7692974E-D146-4325-9F56-FD9536216532",
+    "entry_list_shows": "club",
+    "players": 186,
+    "tervasulka_entrants": [],
+    "tervasulka_medals": 0,
+    "has_published_results": true
   }
 ]
